@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="account_types">
+        <item>CASH</item>
+        <item>GENERAL</item>
+        <item>SAVINGS</item>
+    </string-array>
+
+    <string-array name="currencies">
+        <item>INR ₹</item>
+        <item>USD $</item>
+        <item>EURO €</item>
+    </string-array>
+
+    <string-array name="record_types">
+        <item>Expense</item>
+        <item>Income</item>
+    </string-array>
+
+    <string-array name="record_categories">
+        <item>Loan</item>
+        <item>Vehicle</item>
+        <item>Savings</item>
+        <item>Groceries</item>
+        <item>Entertainment</item>
+        <item>Health</item>
+        <item>Others</item>
+    </string-array>
+</resources>
+
+
